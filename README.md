@@ -31,6 +31,7 @@
 
 * [Gumroad Plan Calculator](http://gumroadplancalculator.yingjiehu.com/) | [Code](https://github.com/huyingjie/gumroad-plan-calculator)
 * [Cloud Hosting Calculator](http://jagermesh.github.io/cloudhostingcalculator/) | [Code](https://github.com/jagermesh/cloudhostingcalculator#cloud-hosting-calculator)
+* [CalcLeap](https://calcleap.com/) | [API](https://calcleap-api.onrender.com/) - 2,900+ free calculators for finance, tax, insurance, health, legal, and real estate. Includes free API with 8 endpoints.
 
 ## <a id="Tax"></a>Tax
 
